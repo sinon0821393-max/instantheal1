@@ -1,0 +1,19 @@
+{
+  "type": "instanthealmod:reaction",
+  "ingredients": [
+    {
+      "item": "instanthealmod:hydrogen_bottle"
+    },
+    {
+      "item": "instanthealmod:hydrogen_bottle"
+    }
+  ],
+  "results": [
+    {
+      "item": "instanthealmod:oxygen_bottle"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ]
+}
